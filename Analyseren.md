@@ -26,3 +26,6 @@
 
 ### Downloads
 > Mijn cv
+
+### Thema switch?
+> of een dark light modus?
